@@ -1,0 +1,60 @@
+﻿Changed database context to 'DW_Opiniones_Rebeca'.
+Filas_Fact_Opinion
+------------------
+               318
+
+(1 rows affected)
+Proceso                                                      Filas_Origen Insertadas  Descartadas Fecha_Hora                            
+------------------------------------------------------------ ------------ ----------- ----------- --------------------------------------
+Fact_Opinion · Redes sociales                                         200           0          88                    2026-12-04 23:39:04
+Fact_Opinion · Reseñas web                                            200           0           0                    2026-12-04 23:39:04
+Fact_Opinion · Encuestas                                              500           0         494                    2026-12-04 23:39:04
+Fact_Opinion · Redes sociales                                         200         112          88                    2026-12-04 23:38:58
+Fact_Opinion · Reseñas web                                            200         200           0                    2026-12-04 23:38:58
+Fact_Opinion · Encuestas                                              500           6         494                    2026-12-04 23:38:58
+
+(6 rows affected)
+Tipo_Canal      Nombre_Canal                                       Clasificacion   Opiniones   Puntaje_Promedio                        
+--------------- -------------------------------------------------- --------------- ----------- ----------------------------------------
+ENCUESTA        EncuestaInterna                                    Negativa                  2                                 1.500000
+ENCUESTA        EncuestaInterna                                    Neutra                    2                                 3.000000
+ENCUESTA        EncuestaInterna                                    Positiva                  2                                 4.000000
+SOCIAL          Facebook                                           Sin clasificar           38                                     NULL
+SOCIAL          Instagram                                          Sin clasificar           47                                     NULL
+SOCIAL          Twitter                                            Sin clasificar           27                                     NULL
+WEB             Sitio web                                          Negativa                 68                                 1.455882
+WEB             Sitio web                                          Neutra                   49                                 3.000000
+WEB             Sitio web                                          Positiva                 83                                 4.506024
+
+(9 rows affected)
+Categoria                                                                        Opiniones  
+-------------------------------------------------------------------------------- -----------
+Electrónica                                                                               74
+Juguetes                                                                                  73
+Hogar                                                                                     71
+Ropa                                                                                      50
+Deportes                                                                                  50
+
+(5 rows affected)
+Anio   Mes Opiniones  
+------ --- -----------
+  2024   9          11
+  2024  10          14
+  2024  11          19
+  2024  12          22
+  2025   1          21
+  2025   2          13
+  2025   3          18
+  2025   4          21
+  2025   5          18
+  2025   6          32
+  2025   7          54
+  2025   8          57
+  2025   9          18
+
+(13 rows affected)
+Duplicados  Con_Desconocido
+----------- ---------------
+          0               0
+
+(1 rows affected)

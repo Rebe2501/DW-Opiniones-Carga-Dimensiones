@@ -1,0 +1,120 @@
+﻿Changed database context to 'DW_Opiniones_Rebeca'.
+Tabla             Registros  
+----------------- -----------
+Dim_Tiempo                732
+Dim_Cliente               501
+Dim_Producto              201
+Dim_Fuente                100
+Dim_Canal                   6
+Dim_Clasificacion           4
+
+(6 rows affected)
+Id_Cliente_SK Id_Cliente_NK Nombre                                                                                                                   Email                                                                                                                                                  Fecha_Inicio     Fecha_Fin        Es_Actual
+------------- ------------- ------------------------------------------------------------------------------------------------------------------------ ------------------------------------------------------------------------------------------------------------------------------------------------------ ---------------- ---------------- ---------
+            0             0 Cliente anónimo o no identificado                                                                                        NULL                                                                                                                                                         1900-01-01             NULL         1
+            1             1 Cliente_1                                                                                                                cliente1@mail.com                                                                                                                                            2026-11-25             NULL         1
+            2             2 Cliente_2                                                                                                                cliente2@mail.com                                                                                                                                            2026-11-25             NULL         1
+            3             3 Cliente_3                                                                                                                cliente3@mail.com                                                                                                                                            2026-11-25             NULL         1
+            4             4 Cliente_4                                                                                                                cliente4@mail.com                                                                                                                                            2026-11-25             NULL         1
+            5             5 Cliente_5                                                                                                                cliente5@mail.com                                                                                                                                            2026-11-25             NULL         1
+            6             6 Cliente_6                                                                                                                cliente6@mail.com                                                                                                                                            2026-11-25             NULL         1
+            7             7 Cliente_7                                                                                                                cliente7@mail.com                                                                                                                                            2026-11-25             NULL         1
+
+(8 rows affected)
+Id_Producto_SK Id_Producto_NK Nombre                                                                                                                   Categoria                                                                       
+-------------- -------------- ------------------------------------------------------------------------------------------------------------------------ --------------------------------------------------------------------------------
+             0              0 Producto no identificado                                                                                                 N/D                                                                             
+             1              1 Producto_1                                                                                                               Juguetes                                                                        
+             2              2 Producto_2                                                                                                               Electrónica                                                                     
+             3              3 Producto_3                                                                                                               Juguetes                                                                        
+             4              4 Producto_4                                                                                                               Ropa                                                                            
+             5              5 Producto_5                                                                                                               Juguetes                                                                        
+             6              6 Producto_6                                                                                                               Hogar                                                                           
+             7              7 Producto_7                                                                                                               Ropa                                                                            
+
+(8 rows affected)
+Categoria                                                                        Productos  
+-------------------------------------------------------------------------------- -----------
+Deportes                                                                                  34
+Electrónica                                                                               37
+Hogar                                                                                     43
+Juguetes                                                                                  53
+Ropa                                                                                      33
+
+(5 rows affected)
+Id_Fuente_SK Id_Fuente_NK Tipo_Fuente                    Fecha_Carga     
+------------ ------------ ------------------------------ ----------------
+           1 F001         Web                                  2025-04-10
+           2 F002         CSV                                  2025-01-01
+           3 F003         CSV                                  2025-03-12
+           4 F004         CSV                                  2025-01-28
+           5 F005         Red Social                           2025-08-02
+           6 F006         Web                                  2025-05-30
+           7 F007         Red Social                           2025-09-10
+           8 F008         Red Social                           2025-08-23
+
+(8 rows affected)
+Id_Canal_SK Nombre_Canal                                       Tipo_Canal     
+----------- -------------------------------------------------- ---------------
+          0 No definido                                        N/D            
+          1 EncuestaInterna                                    ENCUESTA       
+          2 Facebook                                           SOCIAL         
+          3 Instagram                                          SOCIAL         
+          4 Sitio web                                          WEB            
+          5 Twitter                                            SOCIAL         
+
+(6 rows affected)
+Id_Clasificacion_SK Clasificacion   Puntaje_Min Puntaje_Max
+------------------- --------------- ----------- -----------
+                  0 Sin clasificar         NULL        NULL
+                  1 Positiva                  4           5
+                  2 Neutra                    3           3
+                  3 Negativa                  1           2
+
+(4 rows affected)
+Id_Tiempo   Fecha            Anio   Semestre Trimestre Mes Nombre_Mes   Semana_Anio Dia_Mes Nombre_Dia
+----------- ---------------- ------ -------- --------- --- ------------ ----------- ------- ----------
+   20240101       2024-01-01   2024        1         1   1 Enero                  1       1 Lunes     
+   20240102       2024-01-02   2024        1         1   1 Enero                  1       2 Martes    
+   20240103       2024-01-03   2024        1         1   1 Enero                  1       3 Miércoles 
+   20240104       2024-01-04   2024        1         1   1 Enero                  1       4 Jueves    
+   20240105       2024-01-05   2024        1         1   1 Enero                  1       5 Viernes   
+   20240106       2024-01-06   2024        1         1   1 Enero                  1       6 Sábado    
+   20240107       2024-01-07   2024        1         1   1 Enero                  1       7 Domingo   
+   20240108       2024-01-08   2024        1         1   1 Enero                  2       8 Lunes     
+
+(8 rows affected)
+Id_Auditoria Proceso                                                      Filas_Origen Insertadas  Actualizadas Fecha_Hora                             Descartadas
+------------ ------------------------------------------------------------ ------------ ----------- ------------ -------------------------------------- -----------
+           1 Dim_Tiempo                                                            731         731            0                    2026-11-25 21:39:05        NULL
+           2 Dim_Cliente                                                           500         500            0                    2026-11-25 21:39:05        NULL
+           3 Dim_Producto                                                          200         200            0                    2026-11-25 21:39:05        NULL
+           4 Dim_Fuente                                                            100         100            0                    2026-11-25 21:39:05        NULL
+           5 Dim_Canal                                                               5           5            0                    2026-11-25 21:39:05        NULL
+           6 Dim_Clasificacion                                                       4           4            0                    2026-11-25 21:39:05        NULL
+           7 Dim_Tiempo                                                            731           0            0                    2026-11-25 21:39:10        NULL
+           8 Dim_Cliente                                                           500           0            0                    2026-11-25 21:39:10        NULL
+           9 Dim_Producto                                                          200           0            0                    2026-11-25 21:39:10        NULL
+          10 Dim_Fuente                                                            100           0            0                    2026-11-25 21:39:10        NULL
+          11 Dim_Canal                                                               5           0            0                    2026-11-25 21:39:10        NULL
+          12 Dim_Clasificacion                                                       4           0            0                    2026-11-25 21:39:10        NULL
+          13 Dim_Tiempo                                                            731           0            0                    2026-12-04 23:38:57        NULL
+          14 Dim_Cliente                                                           500           0            0                    2026-12-04 23:38:57        NULL
+          15 Dim_Producto                                                          200           0            0                    2026-12-04 23:38:57        NULL
+          16 Dim_Fuente                                                            100           0            0                    2026-12-04 23:38:57        NULL
+          17 Dim_Canal                                                               5           0            0                    2026-12-04 23:38:57        NULL
+          18 Dim_Clasificacion                                                       4           0            0                    2026-12-04 23:38:57        NULL
+          19 Fact_Opinion · Encuestas                                              500           6            0                    2026-12-04 23:38:58         494
+          20 Fact_Opinion · Reseñas web                                            200         200            0                    2026-12-04 23:38:58           0
+          21 Fact_Opinion · Redes sociales                                         200         112            0                    2026-12-04 23:38:58          88
+          22 Dim_Tiempo                                                            731           0            0                    2026-12-04 23:39:04        NULL
+          23 Dim_Cliente                                                           500           0            0                    2026-12-04 23:39:04        NULL
+          24 Dim_Producto                                                          200           0            0                    2026-12-04 23:39:04        NULL
+          25 Dim_Fuente                                                            100           0            0                    2026-12-04 23:39:04        NULL
+          26 Dim_Canal                                                               5           0            0                    2026-12-04 23:39:04        NULL
+          27 Dim_Clasificacion                                                       4           0            0                    2026-12-04 23:39:04        NULL
+          28 Fact_Opinion · Encuestas                                              500           0            0                    2026-12-04 23:39:04         494
+          29 Fact_Opinion · Reseñas web                                            200           0            0                    2026-12-04 23:39:04           0
+          30 Fact_Opinion · Redes sociales                                         200           0            0                    2026-12-04 23:39:04          88
+
+(30 rows affected)

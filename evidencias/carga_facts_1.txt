@@ -1,0 +1,12 @@
+﻿Carga de dimensiones y hechos · DW_Opiniones_Rebeca · 2026-12-04 23:38:56
+------------------------------------------------------------------------------
+Dimensión           Origen  Insertadas  Actualizadas   Tiempo (ms)
+Dim_Tiempo             731           0             0           315
+Dim_Cliente            500           0             0            34
+Dim_Producto           200           0             0            13
+Dim_Fuente             100           0             0            13
+Dim_Canal                5           0             0            12
+Dim_Clasificacion        4           0             0             8
+Fact_Opinion           900         318             0            68
+------------------------------------------------------------------------------
+Total insertadas: 318 · actualizadas: 0

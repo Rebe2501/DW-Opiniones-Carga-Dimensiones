@@ -1,0 +1,10 @@
+﻿Id_Auditoria Proceso Filas_Origen Insertadas Actualizadas Fecha_Hora Descartadas
+------------ ------- ------------ ---------- ------------ ---------- -----------
+19 Fact_Opinion · Encuestas 500 6 0 2026-12-04 23:38:58 494
+20 Fact_Opinion · Reseñas web 200 200 0 2026-12-04 23:38:58 0
+21 Fact_Opinion · Redes sociales 200 112 0 2026-12-04 23:38:58 88
+28 Fact_Opinion · Encuestas 500 0 0 2026-12-04 23:39:04 494
+29 Fact_Opinion · Reseñas web 200 0 0 2026-12-04 23:39:04 0
+30 Fact_Opinion · Redes sociales 200 0 0 2026-12-04 23:39:04 88
+
+(6 rows affected)
